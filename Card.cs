@@ -26,6 +26,7 @@ sealed class Card : Window
     readonly TranslateTransform _slide = new();
     readonly DispatcherTimer _leave = new();
     readonly TextBlock _middle = new() { FontWeight = FontWeights.SemiBold, FontSize = 12, Foreground = Brushes.White };
+    readonly Grid _body;
     Point? _press;
     bool _dragging, _leaving, _sample;
 
@@ -70,7 +71,7 @@ sealed class Card : Window
         var save = Pill(shot.Saved ? Tr("Ver na pasta") : Tr("Salvar"), () => { if (shot.Saved) { shot.Ready.Wait(); Shell.Reveal(shot.Path); } else capturer.Gallery.Save(shot); Leave(); });
         actions.Children.Add(new StackPanel { HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center, Children = { copy, save } });
         _over.Child = actions;
-        var body = new Grid { Width = w, Height = h, Background = Brushes.Transparent, Children = { _back, _picture } };
+        var body = _body = new Grid { Width = w, Height = h, Background = Brushes.Transparent, Children = { _back, _picture } };
         if (shot.Movie) body.Children.Add(new Border { Width = 40, Height = 40, CornerRadius = new(20), Background = new SolidColorBrush(Color.FromArgb(0x99, 0, 0, 0)), Child = Glyphs.Play(20) });
         body.Children.Add(_over);
         body.Children.Add(_rim);
@@ -179,7 +180,8 @@ sealed class Card : Window
     void Rest()
     {
         _leave.Stop();
-        if (IsMouseOver || _dragging || Settings.Current.Seconds == 0 || !IsVisible) return;
+        // So a imagem conta: a sombra em volta tambem recebe o mouse, e sair por ela deixava o cartao parado.
+        if (_body.IsMouseOver || _dragging || Settings.Current.Seconds == 0 || !IsVisible) return;
         _leave.Interval = TimeSpan.FromSeconds(Settings.Current.Seconds);
         _leave.Start();
     }

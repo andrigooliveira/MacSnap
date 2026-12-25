@@ -85,6 +85,7 @@ static class Snapshots
                 // Uma imagem do disco entra como se fosse uma captura, para fotos sem nada da tela.
                 case "exemplo": c.Deliver(Gallery.Open(rest)!, Screens.UnderMouse()); break;
                 case "fixar": Pin.Show(c, c.Gallery.All[0]); break;
+                case "miniatura": Log($"miniatura na tela: {Card.AnyOpen}, tempo {Settings.Current.Seconds} s"); break;
                 case "acoes": Card.Latest!.ShowActions(); break;
                 case "ajustes": settings().Tabs.SelectedIndex = (int)n[0]; break;
                 case "inicio": home(); break;

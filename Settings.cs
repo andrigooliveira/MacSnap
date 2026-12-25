@@ -31,7 +31,7 @@ public sealed class Settings : INotifyPropertyChanged
     ImageFormat _format;
     MovieFormat _movie;
     string _accent = "#0A84FF", _folder = "", _inkColor = "#FF453A", _scene = "";
-    int _seconds = 8, _delay, _fps = 30;
+    int _seconds = 5, _delay, _fps = 30;
     double _scale = 1, _rounding = 14, _opacity = 1, _ink = 4;
     bool _sound = true, _autoUpdate = true, _outline = true, _autoSave = true, _autoCopy = true, _showCard = true, _windowShadow = true, _cursor, _magnifier = true, _recordSound = true, _recordMic, _recordCursor = true, _welcomed;
     string _keyArea = "5,52", _keyScreen = "5,51", _keyBar = "5,53", _keyWindow = "0,0", _keyRecord = "5,54", _keyText = "5,50", _keyScroll = "0,0", _keyRepeat = "0,0";
@@ -149,8 +149,11 @@ public sealed class Settings : INotifyPropertyChanged
         catch (JsonException) { File.Copy(_file, _file + ".invalido", true); }
         // A cor lisa era so o padrao ate a 0.1.1, nao uma escolha: passa uma vez para o vidro.
         var plain = File.Exists(_file) && Current.Look == 0 && Current.Backdrop == Backdrop.Solid;
+        // O mesmo com os 8 segundos da miniatura, o padrao ate a 0.1.3.
+        var slow = File.Exists(_file) && Current.Look < 2 && Current.Seconds == 8;
         Current._loaded = true;
         if (plain) Current.Backdrop = Backdrop.Blur;
-        Current.Look = 1;
+        if (slow) Current.Seconds = 5;
+        Current.Look = 2;
     }
 }
