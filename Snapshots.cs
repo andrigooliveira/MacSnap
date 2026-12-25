@@ -82,6 +82,8 @@ static class Snapshots
                 case "refazer": Edit().Board.Redo(); break;
                 case "exportar": Gallery.Encode(Edit().Board.Render(), Path.Combine(folder, rest + ".png")); break;
                 case "ler": Log("texto: " + await Reader.Read(Gallery.Open(rest)!)); break;
+                // Uma imagem do disco entra como se fosse uma captura, para fotos sem nada da tela.
+                case "exemplo": c.Deliver(Gallery.Open(rest)!, Screens.UnderMouse()); break;
                 case "fixar": Pin.Show(c, c.Gallery.All[0]); break;
                 case "acoes": Card.Latest!.ShowActions(); break;
                 case "ajustes": settings().Tabs.SelectedIndex = (int)n[0]; break;
@@ -107,10 +109,14 @@ static class Snapshots
                 case "foto":
                     await app.Dispatcher.InvokeAsync(() => { }, DispatcherPriority.ApplicationIdle);
                     var (what, name) = (rest.Split(',')[0], rest.Split(',')[1]);
-                    FrameworkElement? e = what switch { "veu" => main, "cartao" => Card.Latest, "aviso" => Toast.Open, "ajustes" => settings(), "menu" => tray.Menu, "opcoes" => c.Session!.Veils.First(v => v.Bar is not null).Bar!.Menu, "pergunta" => app.Windows.OfType<Ask>().FirstOrDefault(), "inicio" => app.Windows.OfType<HomeWindow>().Last(), "editor" => Edit(), "fixado" => app.Windows.OfType<Pin>().Last(), "faixa" => app.Windows.OfType<Strip>().Last(), _ => null };
+                    FrameworkElement? e = what switch { "veu" => main, "barra" => c.Session!.Veils.First(v => v.Bar is not null).Bar, "cartao" => Card.Latest, "aviso" => Toast.Open, "ajustes" => settings(), "menu" => tray.Menu, "opcoes" => c.Session!.Veils.First(v => v.Bar is not null).Bar!.Menu, "pergunta" => app.Windows.OfType<Ask>().FirstOrDefault(), "inicio" => app.Windows.OfType<HomeWindow>().Last(), "editor" => Edit(), "fixado" => app.Windows.OfType<Pin>().Last(), "faixa" => app.Windows.OfType<Strip>().Last(), _ => null };
                     if (e is null) { Log("sem " + what); break; }
-                    var image = new RenderTargetBitmap((int)e.ActualWidth, (int)e.ActualHeight, 96, 96, PixelFormats.Pbgra32);
-                    image.Render(e);
+                    var zoom = n.Length > 2 && n[2] > 0 ? n[2] : 1; // "foto:inicio,nome,2" sai no dobro do tamanho
+                    var image = new RenderTargetBitmap((int)(e.ActualWidth * zoom), (int)(e.ActualHeight * zoom), 96 * zoom, 96 * zoom, PixelFormats.Pbgra32);
+                    // Pelo pincel, sai certo mesmo o que esta deslocado dentro da janela, como a barra.
+                    var paint = new DrawingVisual();
+                    using (var dc = paint.RenderOpen()) dc.DrawRectangle(new VisualBrush(e) { ViewboxUnits = BrushMappingMode.Absolute, Viewbox = new Rect((Point)VisualTreeHelper.GetOffset(e), new Size(e.ActualWidth, e.ActualHeight)) }, null, new Rect(0, 0, e.ActualWidth, e.ActualHeight));
+                    image.Render(e is Window ? e : paint);
                     Gallery.Encode(image, Path.Combine(folder, name + ".png"));
                     break;
                 // Como a pessoa ve, com o vidro e tudo.

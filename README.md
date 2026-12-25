@@ -6,6 +6,8 @@ Captura e gravação de tela para Windows, no jeito do Mac: escolha a área, e a
 
 Feito para uso pessoal, em C# e WPF, com o visual do [MacBar](https://github.com/andrigooliveira/MacBar).
 
+![Editor do MacSnap com uma seta e um texto sobre a captura, a miniatura no canto e a barra de captura](assets/imagens/editor.jpg)
+
 ## O que faz
 
 - **Captura** de uma área, com lupa e medidas; de uma janela, inteira mesmo com outra por cima, com cantos e sombra; da tela; ou da última área de novo.
@@ -15,6 +17,10 @@ Feito para uso pessoal, em C# e WPF, com o visual do [MacBar](https://github.com
 - **Editor:** setas, formas, lápis, marca-texto, texto, números, recorte, esconder partes e um fundo com margem.
 - **Fixar na tela:** a captura fica por cima das outras janelas.
 - **Miniatura** depois de cada captura, e as recentes na tela inicial, no ícone perto do relógio.
+
+| Tela inicial, clara e escura | Fundo com margem no editor |
+|---|---|
+| ![Tela inicial do MacSnap nos temas claro e escuro](assets/imagens/inicio.jpg) | ![Editor do MacSnap com um fundo azul em volta da captura](assets/imagens/fundo.jpg) |
 
 | Atalho | O que faz |
 |---|---|
