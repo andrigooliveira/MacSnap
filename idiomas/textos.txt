@@ -1,0 +1,265 @@
+# Português | English | Español | Français | 简体中文 | 日本語 | Русский
+# Vale para o app e o instalador. A coluna do português é a que está no código.
+# {0} e {1} são trocados na hora por um nome ou número.
+
+# Comuns
+Fechar | Close | Cerrar | Fermer | 关闭 | 閉じる | Закрыть
+Cancelar | Cancel | Cancelar | Annuler | 取消 | キャンセル | Отмена
+Voltar | Back | Atrás | Retour | 返回 | 戻る | Назад
+Atualizar | Update | Actualizar | Mettre à jour | 更新 | アップデート | Обновить
+Procurar | Check | Buscar | Rechercher | 检查 | 確認 | Проверить
+Versão {0} | Version {0} | Versión {0} | Version {0} | 版本 {0} | バージョン {0} | Версия {0}
+Não deu certo | It didn’t work | No funcionó | Ça n’a pas marché | 操作失败 | うまくいきませんでした | Не получилось
+
+# Menu do ícone
+Atualizar para {0} | Update to {0} | Actualizar a {0} | Mettre à jour vers {0} | 更新到 {0} | {0} にアップデート | Обновить до {0}
+Abrir pasta | Open folder | Abrir carpeta | Ouvrir le dossier | 打开文件夹 | フォルダーを開く | Открыть папку
+Ajustes… | Settings… | Ajustes… | Réglages… | 设置… | 設定… | Настройки…
+Sair | Quit | Salir | Quitter | 退出 | 終了 | Выйти
+
+# Tela inicial
+Ver na pasta | Show in folder | Ver en la carpeta | Afficher dans le dossier | 在文件夹中显示 | フォルダーで表示 | Показать в папке
+
+# Cartão
+Outro programa está usando a área de transferência | Another program is using the clipboard | Otro programa está usando el portapapeles | Un autre programme utilise le presse-papiers | 其他程序正在使用剪贴板 | 別のプログラムがクリップボードを使用中です | Буфер обмена занят другой программой
+Copiar | Copy | Copiar | Copier | 复制 | コピー | Копировать
+
+# Ajustes
+Ajustes do MacSnap | MacSnap Settings | Ajustes de MacSnap | Réglages de MacSnap | MacSnap 设置 | MacSnap の設定 | Настройки MacSnap
+Geral | General | General | Général | 通用 | 一般 | Основные
+Iniciar com o Windows | Start with Windows | Iniciar con Windows | Lancer avec Windows | 随 Windows 启动 | Windows と同時に起動 | Запускать с Windows
+Idioma | Language | Idioma | Langue | 语言 | 言語 | Язык
+Aparência | Appearance | Apariencia | Apparence | 外观 | 外観 | Внешний вид
+Tema | Theme | Tema | Thème | 主题 | テーマ | Тема
+Automático | Automatic | Automático | Auto | 自动 | 自動 | Авто
+Claro | Light | Claro | Clair | 浅色 | ライト | Светлая
+Escuro | Dark | Oscuro | Sombre | 深色 | ダーク | Тёмная
+Cor de destaque | Accent color | Color de énfasis | Couleur d’accentuation | 强调色 | アクセントカラー | Цвет акцента
+Azul | Blue | Azul | Bleu | 蓝色 | ブルー | Синий
+Roxo | Purple | Morado | Violet | 紫色 | パープル | Фиолетовый
+Rosa | Pink | Rosa | Rose | 粉色 | ピンク | Розовый
+Vermelho | Red | Rojo | Rouge | 红色 | レッド | Красный
+Laranja | Orange | Naranja | Orange | 橙色 | オレンジ | Оранжевый
+Verde | Green | Verde | Vert | 绿色 | グリーン | Зелёный
+Grafite | Graphite | Grafito | Graphite | 石墨色 | グラファイト | Графитовый
+Guardar em | Save to | Guardar en | Enregistrer dans | 保存到 | 保存先 | Сохранять в
+Trocar… | Change… | Cambiar… | Changer… | 更改… | 変更… | Изменить…
+Tocar um som | Play a sound | Reproducir un sonido | Émettre un son | 播放声音 | サウンドを鳴らす | Воспроизводить звук
+Atualizações | Updates | Actualizaciones | Mises à jour | 更新 | アップデート | Обновления
+Atualizar sozinho | Update automatically | Actualizar automáticamente | Mettre à jour automatiquement | 自动更新 | 自動でアップデート | Обновлять автоматически
+Canto da tela | Screen corner | Esquina de la pantalla | Coin de l’écran | 屏幕角落 | 画面の隅 | Угол экрана
+Em cima, à esquerda | Top left | Arriba a la izquierda | En haut à gauche | 左上 | 左上 | Вверху слева
+Em cima, à direita | Top right | Arriba a la derecha | En haut à droite | 右上 | 右上 | Вверху справа
+Embaixo, à esquerda | Bottom left | Abajo a la izquierda | En bas à gauche | 左下 | 左下 | Внизу слева
+Embaixo, à direita | Bottom right | Abajo a la derecha | En bas à droite | 右下 | 右下 | Внизу справа
+Tempo na tela | Time on screen | Tiempo en pantalla | Durée d’affichage | 显示时间 | 表示時間 | Время показа
+5 s | 5 s | 5 s | 5 s | 5 秒 | 5 秒 | 5 с
+3 s | 3 s | 3 s | 3 s | 3 秒 | 3 秒 | 3 с
+8 s | 8 s | 8 s | 8 s | 8 秒 | 8 秒 | 8 с
+10 s | 10 s | 10 s | 10 s | 10 秒 | 10 秒 | 10 с
+20 s | 20 s | 20 s | 20 s | 20 秒 | 20 秒 | 20 с
+Até fechar | Until closed | Hasta cerrar | Jusqu’à fermeture | 直到关闭 | 閉じるまで | До закрытия
+Visual | Look | Aspecto | Aspect | 样式 | 見た目 | Вид
+Tamanho | Size | Tamaño | Taille | 大小 | サイズ | Размер
+Cantos | Corners | Esquinas | Coins | 圆角 | 角の丸み | Углы
+Fundo | Background | Fondo | Fond | 背景 | 背景 | Фон
+Liso | Solid | Liso | Uni | 纯色 | 単色 | Сплошной
+Vidro | Glass | Cristal | Verre | 玻璃 | ガラス | Стекло
+Contorno | Outline | Contorno | Contour | 轮廓 | 輪郭 | Контур
+Cor por cima | Tint | Tinte | Teinte | 着色 | 色合い | Оттенок
+Desfoque | Blur | Desenfoque | Flou | 模糊 | ぼかし | Размытие
+Refração | Refraction | Refracción | Réfraction | 折射 | 屈折 | Преломление
+Largura da borda | Edge width | Ancho del borde | Largeur du bord | 边缘宽度 | 縁の幅 | Ширина края
+Separação de cores | Color separation | Separación de colores | Séparation des couleurs | 色散 | 色の分離 | Разделение цветов
+Vidro de fábrica | Default glass | Cristal original | Verre d’origine | 默认玻璃效果 | ガラスの初期設定 | Стекло по умолчанию
+Restaurar | Restore | Restaurar | Rétablir | 恢复 | 元に戻す | Восстановить
+Mostrar amostra | Show sample | Mostrar muestra | Afficher un aperçu | 显示示例 | 見本を表示 | Показать образец
+Vidro e Liquid Glass precisam do Windows 11. | Glass and Liquid Glass need Windows 11. | Cristal y Liquid Glass requieren Windows 11. | Verre et Liquid Glass nécessitent Windows 11. | 玻璃和 Liquid Glass 需要 Windows 11。 | ガラスと Liquid Glass には Windows 11 が必要です。 | Для «Стекла» и Liquid Glass нужна Windows 11.
+Baixando… {0} | Downloading… {0} | Descargando… {0} | Téléchargement… {0} | 正在下载… {0} | ダウンロード中… {0} | Загрузка… {0}
+é a mais nova | up to date | es la más reciente | à jour | 已是最新 | 最新です | последняя
+há uma nova | new one available | hay una nueva | nouvelle version disponible | 有新版本 | 新しい版があります | есть новая
+não deu para atualizar | couldn’t update | no se pudo actualizar | mise à jour impossible | 无法更新 | アップデートできませんでした | не удалось обновить
+A atualização publicada não tem a assinatura certa. | The published update doesn’t have the right signature. | La actualización publicada no tiene la firma correcta. | La mise à jour publiée n’a pas la bonne signature. | 发布的更新签名不正确。 | 公開されたアップデートの署名が正しくありません。 | У опубликованного обновления неверная подпись.
+O arquivo baixado não confere com o publicado. | The downloaded file doesn’t match the published one. | El archivo descargado no coincide con el publicado. | Le fichier téléchargé ne correspond pas à celui publié. | 下载的文件与发布的文件不一致。 | ダウンロードしたファイルが公開されたものと一致しません。 | Загруженный файл не совпадает с опубликованным.
+O pacote veio incompleto. | The package is incomplete. | El paquete llegó incompleto. | Le paquet est incomplet. | 安装包不完整。 | パッケージが不完全です。 | Пакет неполный.
+O arquivo é grande demais. | The file is too large. | El archivo es demasiado grande. | Le fichier est trop volumineux. | 文件过大。 | ファイルが大きすぎます。 | Файл слишком большой.
+
+# Escolhas
+Escolher | Choose | Elegir | Choisir | 选择 | 選択 | Выбрать
+
+# Instalador
+Instalador do MacSnap | MacSnap Installer | Instalador de MacSnap | Installateur de MacSnap | MacSnap 安装程序 | MacSnap インストーラー | Установщик MacSnap
+Desinstalador do MacSnap | MacSnap Uninstaller | Desinstalador de MacSnap | Désinstallateur de MacSnap | MacSnap 卸载程序 | MacSnap アンインストーラー | Удаление MacSnap
+Fechar janela | Close window | Cerrar ventana | Fermer la fenêtre | 关闭窗口 | ウィンドウを閉じる | Закрыть окно
+Minimizar | Minimize | Minimizar | Réduire | 最小化 | 最小化 | Свернуть
+Ampliar | Zoom | Ampliar | Agrandir | 缩放 | 拡大 | Развернуть
+Instalar | Install | Instalar | Installer | 安装 | インストール | Установить
+Desinstalar | Uninstall | Desinstalar | Désinstaller | 卸载 | アンインストール | Удалить
+Desenvolvido por | Developed by | Desarrollado por | Développé par | 开发者： | 開発: | Разработка:
+O MacSnap não está instalado | MacSnap isn’t installed | MacSnap no está instalado | MacSnap n’est pas installé | 未安装 MacSnap | MacSnap はインストールされていません | MacSnap не установлен
+Desinstalar o MacSnap | Uninstall MacSnap | Desinstalar MacSnap | Désinstaller MacSnap | 卸载 MacSnap | MacSnap をアンインストール | Удалить MacSnap
+Como você quer instalar? | How do you want to install it? | ¿Cómo quieres instalarlo? | Comment voulez-vous l’installer ? | 如何安装？ | インストール方法を選択 | Как установить?
+Escolha a pasta e os atalhos. | Choose the folder and shortcuts. | Elige la carpeta y los accesos directos. | Choisissez le dossier et les raccourcis. | 选择文件夹和快捷方式。 | フォルダーとショートカットを選んでください。 | Выберите папку и ярлыки.
+O MacSnap precisa do .NET 11, que falta neste computador. Ele será baixado da Microsoft (até 75 MB), e o Windows vai pedir sua permissão. | MacSnap needs .NET 11, which this computer doesn’t have. It will be downloaded from Microsoft (up to 75 MB), and Windows will ask for your permission. | MacSnap necesita .NET 11, que falta en este equipo. Se descargará de Microsoft (hasta 75 MB) y Windows pedirá tu permiso. | MacSnap a besoin de .NET 11, absent de cet ordinateur. Il sera téléchargé chez Microsoft (75 Mo maximum) et Windows demandera votre autorisation. | MacSnap 需要 .NET 11，而此电脑尚未安装。将从 Microsoft 下载（最多 75 MB），Windows 会请求你的许可。 | MacSnap には .NET 11 が必要ですが、この PC にはありません。Microsoft からダウンロードします（最大 75 MB）。Windows が許可を求めます。 | MacSnap нужен .NET 11, которого нет на этом компьютере. Он будет загружен с сайта Microsoft (до 75 МБ), и Windows запросит разрешение.
+Local de instalação | Install location | Ubicación de instalación | Emplacement d’installation | 安装位置 | インストール先 | Место установки
+Escolher… | Choose… | Elegir… | Choisir… | 选择… | 選択… | Выбрать…
+Adicionar atalho na área de trabalho | Add a desktop shortcut | Añadir acceso directo en el escritorio | Ajouter un raccourci sur le bureau | 添加桌面快捷方式 | デスクトップにショートカットを追加 | Добавить ярлык на рабочий стол
+Apagar os arquivos de configuração | Delete the configuration files | Eliminar los archivos de configuración | Supprimer les fichiers de configuration | 删除配置文件 | 設定ファイルを削除 | Удалить файлы настроек
+Desinstalando o MacSnap | Uninstalling MacSnap | Desinstalando MacSnap | Désinstallation de MacSnap | 正在卸载 MacSnap | MacSnap をアンインストール中 | Удаление MacSnap
+Instalando o MacSnap | Installing MacSnap | Instalando MacSnap | Installation de MacSnap | 正在安装 MacSnap | MacSnap をインストール中 | Установка MacSnap
+Atualizando o MacSnap | Updating MacSnap | Actualizando MacSnap | Mise à jour de MacSnap | 正在更新 MacSnap | MacSnap をアップデート中 | Обновление MacSnap
+Preparando… | Preparing… | Preparando… | Préparation… | 正在准备… | 準備中… | Подготовка…
+MacSnap desinstalado | MacSnap uninstalled | MacSnap desinstalado | MacSnap désinstallé | MacSnap 已卸载 | MacSnap をアンインストールしました | MacSnap удалён
+Tudo pronto! | All done! | ¡Todo listo! | C’est prêt ! | 全部完成！ | 完了しました！ | Готово!
+Valeu por ter usado. | Thanks for using it. | Gracias por usarlo. | Merci de l’avoir utilisé. | 感谢使用。 | ご利用ありがとうございました。 | Спасибо, что пользовались.
+O MacSnap está instalado e pode ser aberto agora. | MacSnap is installed and ready to open. | MacSnap está instalado y ya se puede abrir. | MacSnap est installé et peut être ouvert. | MacSnap 已安装，现在可以打开。 | MacSnap をインストールしました。今すぐ開けます。 | MacSnap установлен, его можно открыть.
+Abrir o MacSnap | Open MacSnap | Abrir MacSnap | Ouvrir MacSnap | 打开 MacSnap | MacSnap を開く | Открыть MacSnap
+Onde instalar o MacSnap | Where to install MacSnap | Dónde instalar MacSnap | Où installer MacSnap | 选择 MacSnap 的安装位置 | MacSnap のインストール先 | Куда установить MacSnap
+O MacSnap precisa do Windows 10 (2004) ou mais novo. | MacSnap needs Windows 10 (2004) or later. | MacSnap necesita Windows 10 (2004) o posterior. | MacSnap nécessite Windows 10 (2004) ou plus récent. | MacSnap 需要 Windows 10 (2004) 或更高版本。 | MacSnap には Windows 10 (2004) 以降が必要です。 | MacSnap нужна Windows 10 (2004) или новее.
+Fechando o MacSnap… | Closing MacSnap… | Cerrando MacSnap… | Fermeture de MacSnap… | 正在关闭 MacSnap… | MacSnap を終了中… | Закрытие MacSnap…
+Copiando os arquivos… | Copying files… | Copiando los archivos… | Copie des fichiers… | 正在复制文件… | ファイルをコピー中… | Копирование файлов…
+Criando os atalhos… | Creating shortcuts… | Creando los accesos directos… | Création des raccourcis… | 正在创建快捷方式… | ショートカットを作成中… | Создание ярлыков…
+Pronto | Done | Listo | Terminé | 完成 | 完了 | Готово
+O Windows não deixa gravar nesta pasta. Volte e escolha uma pasta sua. | Windows doesn’t allow writing to this folder. Go back and choose one of your own. | Windows no permite escribir en esta carpeta. Vuelve y elige una tuya. | Windows ne permet pas d’écrire dans ce dossier. Revenez et choisissez l’un des vôtres. | Windows 不允许写入此文件夹。请返回并选择你自己的文件夹。 | このフォルダーには書き込めません。戻って自分のフォルダーを選んでください。 | Windows не разрешает запись в эту папку. Вернитесь и выберите свою.
+Este arquivo não traz o MacSnap dentro. | This file doesn’t contain MacSnap. | Este archivo no contiene MacSnap. | Ce fichier ne contient pas MacSnap. | 此文件不包含 MacSnap。 | このファイルには MacSnap が含まれていません。 | В этом файле нет MacSnap.
+O pacote está estragado. Baixe o instalador de novo. | The package is damaged. Download the installer again. | El paquete está dañado. Vuelve a descargar el instalador. | Le paquet est endommagé. Téléchargez à nouveau l’installateur. | 安装包已损坏。请重新下载安装程序。 | パッケージが壊れています。インストーラーをもう一度ダウンロードしてください。 | Пакет повреждён. Скачайте установщик заново.
+O MacSnap ainda está aberto. Feche pelo menu dele e tente de novo. | MacSnap is still open. Close it from its menu and try again. | MacSnap sigue abierto. Ciérralo desde su menú e inténtalo de nuevo. | MacSnap est encore ouvert. Fermez-le depuis son menu et réessayez. | MacSnap 仍在运行。请从其菜单中退出后重试。 | MacSnap がまだ開いています。メニューから終了してもう一度お試しください。 | MacSnap ещё открыт. Закройте его через меню и повторите.
+O MacSnap não está mais nesta pasta. | MacSnap is no longer in this folder. | MacSnap ya no está en esta carpeta. | MacSnap n’est plus dans ce dossier. | MacSnap 已不在此文件夹中。 | MacSnap はこのフォルダーにありません。 | MacSnap больше нет в этой папке.
+Tirando os atalhos… | Removing shortcuts… | Quitando los accesos directos… | Retrait des raccourcis… | 正在移除快捷方式… | ショートカットを削除中… | Удаление ярлыков…
+Apagando os arquivos… | Deleting files… | Eliminando los archivos… | Suppression des fichiers… | 正在删除文件… | ファイルを削除中… | Удаление файлов…
+Levando seus ajustes para a Lixeira… | Moving your settings to the Recycle Bin… | Enviando tus ajustes a la Papelera… | Déplacement de vos réglages vers la Corbeille… | 正在将设置移至回收站… | 設定をごみ箱に移動中… | Перемещение настроек в корзину…
+Baixando o .NET da Microsoft… | Downloading .NET from Microsoft… | Descargando .NET de Microsoft… | Téléchargement de .NET chez Microsoft… | 正在从 Microsoft 下载 .NET… | Microsoft から .NET をダウンロード中… | Загрузка .NET с сайта Microsoft…
+O .NET baixado não tem a assinatura da Microsoft, então não foi aberto. Tente de novo. | The downloaded .NET isn’t signed by Microsoft, so it wasn’t opened. Try again. | El .NET descargado no tiene la firma de Microsoft, así que no se abrió. Inténtalo de nuevo. | Le .NET téléchargé n’est pas signé par Microsoft et n’a donc pas été ouvert. Réessayez. | 下载的 .NET 没有 Microsoft 签名，因此未打开。请重试。 | ダウンロードした .NET に Microsoft の署名がないため、開きませんでした。もう一度お試しください。 | У загруженного .NET нет подписи Microsoft, поэтому он не был открыт. Повторите попытку.
+Instalando o .NET. O Windows vai pedir sua permissão… | Installing .NET. Windows will ask for your permission… | Instalando .NET. Windows pedirá tu permiso… | Installation de .NET. Windows va demander votre autorisation… | 正在安装 .NET。Windows 会请求你的许可… | .NET をインストール中。Windows が許可を求めます… | Установка .NET. Windows запросит разрешение…
+O MacSnap precisa do .NET 11 para abrir, e a instalação dele foi cancelada. | MacSnap needs .NET 11 to open, and its installation was canceled. | MacSnap necesita .NET 11 para abrirse y su instalación se canceló. | MacSnap a besoin de .NET 11 pour s’ouvrir, et son installation a été annulée. | MacSnap 需要 .NET 11 才能运行，但其安装已取消。 | MacSnap を開くには .NET 11 が必要ですが、インストールがキャンセルされました。 | Для запуска MacSnap нужен .NET 11, а его установка была отменена.
+Não deu para instalar o .NET 11 (código {0}). | Couldn’t install .NET 11 (code {0}). | No se pudo instalar .NET 11 (código {0}). | Impossible d’installer .NET 11 (code {0}). | 无法安装 .NET 11（代码 {0}）。 | .NET 11 をインストールできませんでした（コード {0}）。 | Не удалось установить .NET 11 (код {0}).
+Sem conexão para baixar o .NET 11. Confira a internet e tente de novo. | No connection to download .NET 11. Check your internet and try again. | No hay conexión para descargar .NET 11. Revisa tu internet e inténtalo de nuevo. | Pas de connexion pour télécharger .NET 11. Vérifiez Internet et réessayez. | 无法联网下载 .NET 11。请检查网络后重试。 | .NET 11 をダウンロードできません。インターネット接続を確認してもう一度お試しください。 | Нет соединения для загрузки .NET 11. Проверьте интернет и повторите.
+
+# Captura
+Capturar | Capture | Capturar | Capturer | 截取 | 撮影 | Снять
+Capturar uma área | Capture an area | Capturar un área | Capturer une zone | 截取区域 | 範囲を撮影 | Снять область
+Capturar uma janela | Capture a window | Capturar una ventana | Capturer une fenêtre | 截取窗口 | ウインドウを撮影 | Снять окно
+Capturar a tela inteira | Capture the whole screen | Capturar toda la pantalla | Capturer tout l’écran | 截取整个屏幕 | 画面全体を撮影 | Снять весь экран
+Capturar com rolagem | Scrolling capture | Captura con desplazamiento | Capture avec défilement | 滚动截图 | スクロール撮影 | Снимок с прокруткой
+Repetir a última área | Repeat last area | Repetir la última área | Répéter la dernière zone | 重复上次区域 | 前回の範囲を撮影 | Повторить последнюю область
+Copiar o texto de uma área | Copy text from an area | Copiar el texto de un área | Copier le texte d’une zone | 复制区域中的文字 | 範囲内の文字をコピー | Скопировать текст из области
+Gravar | Record | Grabar | Enregistrer | 录制 | 録画 | Записать
+Gravar a tela | Record the screen | Grabar la pantalla | Enregistrer l’écran | 录制屏幕 | 画面を録画 | Записать экран
+Gravar a tela inteira | Record the whole screen | Grabar toda la pantalla | Enregistrer tout l’écran | 录制整个屏幕 | 画面全体を録画 | Записать весь экран
+Gravar uma área | Record an area | Grabar un área | Enregistrer une zone | 录制区域 | 範囲を録画 | Записать область
+Todas as opções | All options | Todas las opciones | Toutes les options | 所有选项 | すべてのオプション | Все параметры
+Opções | Options | Opciones | Options | 选项 | オプション | Параметры
+Temporizador | Timer | Temporizador | Minuteur | 定时器 | タイマー | Таймер
+Nenhum | None | Ninguno | Aucun | 无 | なし | Нет
+{0} segundos | {0} seconds | {0} segundos | {0} secondes | {0} 秒 | {0} 秒 | {0} с
+Copiar ao capturar | Copy when capturing | Copiar al capturar | Copier à la capture | 截图后复制 | 撮影時にコピー | Копировать при съёмке
+Mostrar a miniatura | Show thumbnail | Mostrar la miniatura | Afficher la miniature | 显示缩略图 | サムネールを表示 | Показывать миниатюру
+Mostrar o cursor | Show pointer | Mostrar el cursor | Afficher le pointeur | 显示光标 | ポインタを表示 | Показывать курсор
+{0} copiado | {0} copied | {0} copiado | {0} copié | 已复制 {0} | {0} をコピーしました | {0} скопирован
+Captura | Capture | Captura | Capture | 截图 | スクリーンショット | Снимок
+Captura copiada | Capture copied | Captura copiada | Capture copiée | 截图已复制 | コピーしました | Снимок скопирован
+Captura guardada | Capture saved | Captura guardada | Capture enregistrée | 截图已保存 | 保存しました | Снимок сохранён
+Não deu para abrir a imagem | Couldn’t open the image | No se pudo abrir la imagen | Impossible d’ouvrir l’image | 无法打开图片 | 画像を開けませんでした | Не удалось открыть изображение
+Escolha uma área mais alta para rolar | Choose a taller area to scroll | Elige un área más alta para desplazar | Choisissez une zone plus haute pour défiler | 请选择更高的区域来滚动 | スクロールするにはもっと縦長の範囲を選んでください | Для прокрутки выберите область повыше
+Rolando a página… | Scrolling the page… | Desplazando la página… | Défilement de la page… | 正在滚动页面… | ページをスクロール中… | Прокрутка страницы…
+Rolando a página… {0} px | Scrolling the page… {0} px | Desplazando la página… {0} px | Défilement de la page… {0} px | 正在滚动页面… {0} px | ページをスクロール中… {0} px | Прокрутка страницы… {0} px
+Concluir | Finish | Terminar | Terminer | 完成 | 完了 | Готово
+Nenhum texto encontrado | No text found | No se encontró texto | Aucun texte trouvé | 未找到文字 | 文字が見つかりません | Текст не найден
+Texto copiado | Text copied | Texto copiado | Texte copié | 文字已复制 | 文字をコピーしました | Текст скопирован
+O Windows não tem o leitor de texto do seu idioma | Windows has no text reader for your language | Windows no tiene el lector de texto de tu idioma | Windows n’a pas de lecteur de texte pour votre langue | Windows 没有适合你语言的文字识别 | お使いの言語の文字認識が Windows にありません | В Windows нет распознавания текста для вашего языка
+Ele vem com o pacote de idioma, nas Configurações do Windows. | It comes with the language pack, in Windows Settings. | Viene con el paquete de idioma, en Configuración de Windows. | Il est fourni avec le module linguistique, dans les Paramètres Windows. | 它包含在 Windows 设置的语言包中。 | Windows の設定の言語パックに含まれています。 | Оно входит в языковой пакет в параметрах Windows.
+
+# Gravação
+Gravação | Recording | Grabación | Enregistrement | 录制内容 | 録画 | Запись
+Gravação guardada | Recording saved | Grabación guardada | Enregistrement sauvegardé | 录制内容已保存 | 録画を保存しました | Запись сохранена
+Gravando. Clique para parar | Recording. Click to stop | Grabando. Haz clic para parar | Enregistrement en cours. Cliquez pour arrêter | 正在录制。点击停止 | 録画中。クリックで停止 | Идёт запись. Нажмите, чтобы остановить
+Pausar | Pause | Pausar | Pause | 暂停 | 一時停止 | Пауза
+Continuar | Resume | Continuar | Reprendre | 继续 | 再開 | Продолжить
+Parar | Stop | Parar | Arrêter | 停止 | 停止 | Стоп
+Descartar a gravação | Discard recording | Descartar la grabación | Supprimer l’enregistrement | 放弃录制 | 録画を破棄 | Удалить запись
+Formato | Format | Formato | Format | 格式 | フォーマット | Формат
+Vídeo (MP4) | Video (MP4) | Vídeo (MP4) | Vidéo (MP4) | 视频 (MP4) | ビデオ (MP4) | Видео (MP4)
+GIF, sem som | GIF, no sound | GIF, sin sonido | GIF, sans son | GIF，无声音 | GIF（音声なし） | GIF, без звука
+Som | Sound | Sonido | Son | 声音 | サウンド | Звук
+Som do computador | Computer sound | Sonido del ordenador | Son de l’ordinateur | 电脑声音 | コンピュータの音 | Звук компьютера
+Microfone | Microphone | Micrófono | Microphone | 麦克风 | マイク | Микрофон
+Quadros por segundo | Frames per second | Fotogramas por segundo | Images par seconde | 每秒帧数 | フレームレート | Кадров в секунду
+O GIF não tem som, vai a 15 quadros por segundo e tem até 1000 pixels de largura. | GIFs have no sound, run at up to 15 frames per second and are up to 1000 pixels wide. | El GIF no tiene sonido, va a 15 fotogramas por segundo y mide hasta 1000 píxeles de ancho. | Le GIF n’a pas de son, va jusqu’à 15 images par seconde et 1000 pixels de large. | GIF 没有声音，最高每秒 15 帧，宽度最多 1000 像素。 | GIF は音声なし、最大 15 フレーム/秒、幅は最大 1000 ピクセルです。 | GIF без звука, до 15 кадров в секунду и до 1000 пикселей в ширину.
+O Windows não entregou a imagem da tela. | Windows didn’t provide the screen image. | Windows no entregó la imagen de la pantalla. | Windows n’a pas fourni l’image de l’écran. | Windows 未提供屏幕图像。 | Windows から画面の画像を取得できませんでした。 | Windows не передала изображение экрана.
+O Windows não conseguiu preparar o vídeo ({0}). | Windows couldn’t prepare the video ({0}). | Windows no pudo preparar el vídeo ({0}). | Windows n’a pas pu préparer la vidéo ({0}). | Windows 无法准备视频（{0}）。 | Windows がビデオを準備できませんでした（{0}）。 | Windows не удалось подготовить видео ({0}).
+
+# Miniatura e tela inicial
+Mover para a Lixeira | Move to Recycle Bin | Mover a la Papelera | Placer dans la Corbeille | 移到回收站 | ごみ箱に入れる | Переместить в корзину
+Fixar na tela | Pin to screen | Fijar en la pantalla | Épingler à l’écran | 固定在屏幕上 | 画面にピンで固定 | Закрепить на экране
+Tamanho original | Original size | Tamaño original | Taille d’origine | 原始大小 | 元のサイズ | Исходный размер
+Editar | Edit | Editar | Modifier | 编辑 | 編集 | Изменить
+Salvar | Save | Guardar | Enregistrer | 保存 | 保存 | Сохранить
+Não salvar | Don't save | No guardar | Ne pas enregistrer | 不保存 | 保存しない | Не сохранять
+Aumentar a janela | Zoom window | Ampliar la ventana | Agrandir la fenêtre | 放大窗口 | ウィンドウを拡大 | Развернуть окно
+Área | Area | Área | Zone | 区域 | 範囲 | Область
+Janela | Window | Ventana | Fenêtre | 窗口 | ウインドウ | Окно
+Tela | Screen | Pantalla | Écran | 屏幕 | 画面 | Экран
+Barra | Toolbar | Barra | Barre | 工具栏 | ツールバー | Панель
+Rolagem | Scrolling | Desplazar | Défilement | 滚动 | スクロール | Прокрутка
+Texto | Text | Texto | Texte | 文字 | テキスト | Текст
+Repetir | Repeat | Repetir | Répéter | 重复 | 繰り返す | Повторить
+Recentes | Recent | Recientes | Récents | 最近 | 最近の項目 | Недавние
+Suas capturas aparecem aqui | Your captures appear here | Tus capturas aparecen aquí | Vos captures apparaissent ici | 你的截图会显示在这里 | 撮影したものがここに表示されます | Здесь появятся ваши снимки
+
+# Editor
+Selecionar | Select | Seleccionar | Sélectionner | 选择 | 選択 | Выбрать
+Seta | Arrow | Flecha | Flèche | 箭头 | 矢印 | Стрелка
+Linha | Line | Línea | Ligne | 直线 | 線 | Линия
+Retângulo | Rectangle | Rectángulo | Rectangle | 矩形 | 四角形 | Прямоугольник
+Elipse | Ellipse | Elipse | Ellipse | 椭圆 | 楕円 | Эллипс
+Lápis | Pencil | Lápiz | Crayon | 铅笔 | 鉛筆 | Карандаш
+Marca-texto | Highlighter | Resaltador | Surligneur | 荧光笔 | 蛍光ペン | Маркер
+Número | Number | Número | Numéro | 序号 | 番号 | Номер
+Esconder | Hide content | Ocultar | Masquer | 遮盖 | 隠す | Скрыть
+Recortar | Crop | Recortar | Recadrer | 裁剪 | 切り抜き | Обрезать
+Desfazer | Undo | Deshacer | Annuler l’action | 撤销 | 取り消す | Отменить действие
+Refazer | Redo | Rehacer | Rétablir | 重做 | やり直す | Повторить действие
+Copiar o texto da imagem | Copy text from the image | Copiar el texto de la imagen | Copier le texte de l’image | 复制图片中的文字 | 画像の文字をコピー | Скопировать текст с изображения
+Clique em uma marca para mover, mudar ou apagar | Click a mark to move, change or delete it | Haz clic en una marca para moverla, cambiarla o borrarla | Cliquez sur une marque pour la déplacer, la modifier ou la supprimer | 点击标记以移动、修改或删除 | マークをクリックして移動、変更、削除 | Нажмите на пометку, чтобы переместить, изменить или удалить её
+Arraste para recortar | Drag to crop | Arrastra para recortar | Faites glisser pour recadrer | 拖动以裁剪 | ドラッグして切り抜き | Перетащите, чтобы обрезать
+Imagem inteira | Whole image | Imagen completa | Image entière | 整张图片 | 画像全体 | Всё изображение
+Sem fundo | No background | Sin fondo | Sans fond | 无背景 | 背景なし | Без фона
+Fundo {0} | Background {0} | Fondo {0} | Fond {0} | 背景 {0} | 背景 {0} | Фон {0}
+Margem | Margin | Margen | Marge | 边距 | 余白 | Отступ
+Blocos | Pixels | Bloques | Pixels | 马赛克 | モザイク | Пиксели
+Tarja | Solid bar | Banda sólida | Bande pleine | 纯色遮盖 | 塗りつぶし | Заливка
+Quer salvar o que você mudou? | Do you want to save your changes? | ¿Quieres guardar los cambios? | Voulez-vous enregistrer vos modifications ? | 要保存更改吗？ | 変更を保存しますか？ | Сохранить изменения?
+
+# Ajustes do MacSnap
+Salvar sozinho na pasta | Save to the folder automatically | Guardar en la carpeta automáticamente | Enregistrer automatiquement dans le dossier | 自动保存到文件夹 | フォルダーに自動で保存 | Автоматически сохранять в папку
+Sem salvar sozinho, as 30 últimas capturas ficam só nos recentes. | Without automatic saving, only the last 30 captures are kept, in Recent. | Sin guardado automático, solo quedan las 30 últimas capturas en Recientes. | Sans enregistrement automatique, seules les 30 dernières captures restent dans Récents. | 关闭自动保存时，仅在“最近”中保留最近 30 张截图。 | 自動保存がオフの場合、最近の 30 件だけが「最近の項目」に残ります。 | Без автосохранения в «Недавних» остаются только последние 30 снимков.
+Ao capturar | When capturing | Al capturar | Lors de la capture | 截图时 | 撮影時 | При съёмке
+Copiar para colar em seguida | Copy, ready to paste | Copiar para pegar enseguida | Copier pour coller aussitôt | 复制以便直接粘贴 | コピーしてすぐ貼り付け | Копировать для вставки
+Na imagem | In the image | En la imagen | Dans l’image | 图片内容 | 画像の内容 | На изображении
+Sombra em volta das janelas | Shadow around windows | Sombra alrededor de las ventanas | Ombre autour des fenêtres | 窗口周围的阴影 | ウインドウの影 | Тень вокруг окон
+Lupa ao escolher a área | Magnifier when choosing an area | Lupa al elegir el área | Loupe lors du choix de la zone | 选择区域时显示放大镜 | 範囲選択時に拡大鏡を表示 | Лупа при выборе области
+Miniatura | Thumbnail | Miniatura | Miniature | 缩略图 | サムネール | Миниатюра
+Mostrar depois de capturar | Show after capturing | Mostrar después de capturar | Afficher après la capture | 截图后显示 | 撮影後に表示 | Показывать после съёмки
+Painéis | Panels | Paneles | Panneaux | 面板 | パネル | Панели
+Vale para a tela inicial, os avisos e os controles de gravação. | Applies to the home panel, notices and recording controls. | Se aplica al panel inicial, los avisos y los controles de grabación. | S’applique au panneau d’accueil, aux avis et aux commandes d’enregistrement. | 适用于主面板、提示和录制控件。 | ホームパネル、通知、録画コントロールに適用されます。 | Действует для главной панели, уведомлений и управления записью.
+Atalhos | Shortcuts | Atajos | Raccourcis | 快捷键 | ショートカット | Сочетания клавиш
+Clique em um atalho e aperte o novo. Backspace deixa sem atalho. | Click a shortcut and press the new one. Backspace removes it. | Haz clic en un atajo y pulsa el nuevo. Retroceso lo quita. | Cliquez sur un raccourci et appuyez sur le nouveau. Retour arrière le supprime. | 点击快捷键并按下新的组合。退格键可清除。 | ショートカットをクリックして新しいキーを押します。Backspace で解除します。 | Нажмите на сочетание и введите новое. Backspace удаляет его.
+Tecla Print Screen | Print Screen key | Tecla Impr Pant | Touche Impr. écran | Print Screen 键 | Print Screen キー | Клавиша Print Screen
+Escolha o que a tecla captura; a Ferramenta de Captura do Windows deixa de usá-la. Se ela ainda abrir, saia da sua conta do Windows e entre de novo. | Choose what the key captures; the Windows Snipping Tool stops using it. If it still opens, sign out of Windows and sign in again. | Elige qué captura la tecla; Recortes de Windows deja de usarla. Si aún se abre, cierra sesión en Windows y vuelve a entrar. | Choisissez ce que la touche capture ; l’Outil Capture de Windows ne l’utilise plus. S’il s’ouvre encore, déconnectez-vous de Windows puis reconnectez-vous. | 选择此键截取的内容；Windows 截图工具将不再使用它。如果仍会打开，请注销 Windows 后重新登录。 | キーで撮影する対象を選びます。Windows の Snipping Tool はこのキーを使わなくなります。まだ開く場合は、サインアウトして再度サインインしてください。 | Выберите, что снимает клавиша; «Ножницы» Windows перестанут её использовать. Если они всё ещё открываются, выйдите из Windows и войдите снова.
+Outro programa ainda está com a tecla PrtSc. Se for o Windows, saia da sua conta e entre de novo. | Another program still has the PrtSc key. If it’s Windows, sign out and sign in again. | Otro programa aún tiene la tecla PrtSc. Si es Windows, cierra sesión y vuelve a entrar. | Un autre programme utilise encore la touche Impr. écran. Si c’est Windows, déconnectez-vous puis reconnectez-vous. | 其他程序仍在占用 PrtSc 键。如果是 Windows，请注销后重新登录。 | 別のプログラムが PrtSc キーを使用しています。Windows の場合は、サインアウトして再度サインインしてください。 | Клавиша PrtSc всё ещё занята другой программой. Если это Windows, выйдите из системы и войдите снова.
+Outro programa já usa este atalho | Another program already uses this shortcut | Otro programa ya usa este atajo | Un autre programme utilise déjà ce raccourci | 其他程序已使用此快捷键 | 別のプログラムがこのショートカットを使用しています | Это сочетание уже занято другой программой
+Termine a captura ou a gravação para trocar o idioma. | Finish the capture or recording to change the language. | Termina la captura o la grabación para cambiar el idioma. | Terminez la capture ou l’enregistrement pour changer la langue. | 请先完成截图或录制，再更改语言。 | 言語を変更するには、撮影または録画を終えてください。 | Чтобы сменить язык, завершите съёмку или запись.
+Onde guardar as capturas | Where to save captures | Dónde guardar las capturas | Où enregistrer les captures | 截图保存位置 | 保存先 | Куда сохранять снимки
+
+# Instalador do MacSnap
+O app e os atalhos dele saem do computador. Suas capturas ficam. | The app and its shortcuts are removed. Your captures stay. | Se quitan la app y sus accesos directos. Tus capturas se quedan. | L’app et ses raccourcis sont supprimés. Vos captures restent. | 将移除应用及其快捷方式。你的截图会保留。 | アプリとショートカットを削除します。撮影したものは残ります。 | Приложение и ярлыки будут удалены. Ваши снимки останутся.
+Captura e gravação de tela para Windows | Screen capture and recording for Windows | Captura y grabación de pantalla para Windows | Capture et enregistrement d’écran pour Windows | Windows 截图与录屏 | Windows 用の画面撮影と録画 | Снимки и запись экрана для Windows
+Ajustes e capturas não salvas vão para a Lixeira | Settings and unsaved captures go to the Recycle Bin | Los ajustes y las capturas sin guardar van a la Papelera | Les réglages et les captures non enregistrées vont dans la Corbeille | 设置和未保存的截图会移到回收站 | 設定と未保存の画像はごみ箱に移動します | Настройки и несохранённые снимки попадут в корзину
+
+# Atalhos
+Espaço | Space | Espacio | Espace | 空格 | スペース | Пробел
+Aperte o atalho… | Press the shortcut… | Pulsa el atajo… | Appuyez sur le raccourci… | 请按下快捷键… | ショートカットを押してください… | Нажмите сочетание…
+Junte com Ctrl, Alt ou Win | Combine with Ctrl, Alt or Win | Combina con Ctrl, Alt o Win | À combiner avec Ctrl, Alt ou Win | 请与 Ctrl、Alt 或 Win 组合 | Ctrl、Alt、Winと組み合わせてください | Добавьте Ctrl, Alt или Win
+{0} já está em uso. Tente outro | {0} is already in use. Try another | {0} ya está en uso. Prueba otro | {0} est déjà utilisé. Essayez-en un autre | {0} 已被占用，请换一个 | {0} は使用中です。別のものをお試しください | {0} уже занято. Выберите другое
+Win+Shift+S | Win+Shift+S | Win+Mayús+S | Win+Maj+S | Win+Shift+S | Win+Shift+S | Win+Shift+S
+O Win+Shift+S abre a barra de captura. Clique em Escolher e, na tela do Windows, ponha o MacSnap em MS-SCREENCLIP. É uma vez só. | Win+Shift+S opens the capture bar. Click Choose and, on the Windows page, set MacSnap for MS-SCREENCLIP. You only do this once. | Win+Mayús+S abre la barra de captura. Haz clic en Elegir y, en la página de Windows, pon MacSnap en MS-SCREENCLIP. Solo una vez. | Win+Maj+S ouvre la barre de capture. Cliquez sur Choisir puis, sur la page de Windows, mettez MacSnap pour MS-SCREENCLIP. Une seule fois. | Win+Shift+S 打开截图工具栏。点击“选择”，然后在 Windows 页面中将 MS-SCREENCLIP 设为 MacSnap。只需一次。 | Win+Shift+S でキャプチャバーを開きます。「選択」をクリックし、Windows の画面で MS-SCREENCLIP を MacSnap にしてください。一度だけです。 | Win+Shift+S открывает панель захвата. Нажмите «Выбрать» и на странице Windows назначьте MacSnap для MS-SCREENCLIP. Это нужно сделать один раз.
